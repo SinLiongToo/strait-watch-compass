@@ -1,5 +1,21 @@
 window.mnd_records = [
   {
+    "date": "2026-12-20",
+    "type": "ship",
+    "count": 5,
+    "location": "台海周邊海域",
+    "notes": "迄0600時止，偵獲共艦5艘及公務船1艘，持續在臺海周邊活動",
+    "source": "中華民國國防部"
+  },
+  {
+    "date": "2026-12-20",
+    "type": "vessel",
+    "count": 1,
+    "location": "台海周邊海域",
+    "notes": "迄0600時止，偵獲共艦5艘及公務船1艘，持續在臺海周邊活動",
+    "source": "中華民國國防部"
+  },
+  {
     "date": "2026-12-19",
     "type": "air",
     "count": 2,
